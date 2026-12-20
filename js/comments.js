@@ -9,7 +9,7 @@
     '<div class="field"><label for="cmt-msg">Komentar</label><textarea id="cmt-msg" maxlength="500" required></textarea><div class="hint"><span id="cmt-count">0</span>/500 karakter</div><div class="err" id="cmt-msg-err" role="alert"></div></div>' +
     '<div class="hp" aria-hidden="true"><label>Website<input id="cmt-hp" type="text" tabindex="-1" autocomplete="off"></label></div>' +
     '<button class="btn btn-primary" id="cmt-send" type="submit">Kirim komentar</button></form></div>' +
-    '<div><div id="cmt-list" aria-live="polite"></div>< div style="margin-top:16px"><button class="btn btn-outline btn-sm" id="cmt-more" hidden>Muat lebih banyak</button></div></div></div>';
+    '<div><div id="cmt-list" aria-live="polite"></div><div style="margin-top:16px"><button class="btn btn-outline btn-sm" id="cmt-more" hidden>Muat lebih banyak</button></div></div></div>';
   const $ = id => document.getElementById(id);
   const nameEl = $('cmt-name'), msgEl = $('cmt-msg'), list = $('cmt-list'), more = $('cmt-more');
   nameEl.value = PD.store.get('nickname', '');
